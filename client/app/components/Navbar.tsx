@@ -31,6 +31,7 @@ export default function Navbar() {
             <Link href="/" className={styles.link}>Home</Link>
             <Link href="/items" className={styles.link}>Items</Link>
             <Link href="/about" className={styles.link}>About</Link>
+            <Link href="/contact" className={styles.link}>Contact</Link>
             
             {!loading && (
               <div className={styles.authSection}>
@@ -91,6 +92,7 @@ export default function Navbar() {
           <Link href="/" className={styles.mobileLink} onClick={() => setMobileMenuOpen(false)}>Home</Link>
           <Link href="/items" className={styles.mobileLink} onClick={() => setMobileMenuOpen(false)}>Items</Link>
           <Link href="/about" className={styles.mobileLink} onClick={() => setMobileMenuOpen(false)}>About</Link>
+          <Link href="/contact" className={styles.mobileLink} onClick={() => setMobileMenuOpen(false)}>Contact</Link>
           {!loading && !user && (
             <Link href="/login" className="btn" onClick={() => setMobileMenuOpen(false)}>Login</Link>
           )}

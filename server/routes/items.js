@@ -2,14 +2,7 @@ const express = require('express');
 const Item = require('../models/Item');
 const router = express.Router();
 
-// Middleware placeholder for Firebase Auth Verification
-// In a real scenario, you'd use firebase-admin to verify tokens
-const authMiddleware = (req, res, next) => {
-  // const token = req.headers.authorization?.split('Bearer ')[1];
-  // Verify token here...
-  req.user = { uid: 'anonymous' }; // Mock user for now
-  next();
-};
+const authMiddleware = require('../middleware/auth');
 
 // GET all items
 router.get('/', async (req, res) => {

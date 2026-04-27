@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Twitter, Github, Linkedin } from "lucide-react";
+import { Send, Code, Globe } from "lucide-react";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -21,6 +21,7 @@ export default function Footer() {
             <li><Link href="/">Home</Link></li>
             <li><Link href="/items">Discover Items</Link></li>
             <li><Link href="/about">About Us</Link></li>
+            <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>
 
@@ -36,9 +37,9 @@ export default function Footer() {
         <div className={styles.socials}>
           <h3 className={styles.heading}>Connect</h3>
           <div className={styles.socialIcons}>
-            <a href="#" aria-label="Twitter"><Twitter size={20} /></a>
-            <a href="#" aria-label="GitHub"><Github size={20} /></a>
-            <a href="#" aria-label="LinkedIn"><Linkedin size={20} /></a>
+            <a href="#" aria-label="Twitter"><Send size={20} /></a>
+            <a href="#" aria-label="GitHub"><Code size={20} /></a>
+            <a href="#" aria-label="LinkedIn"><Globe size={20} /></a>
           </div>
         </div>
       </div>

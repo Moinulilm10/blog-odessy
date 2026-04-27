@@ -42,15 +42,13 @@ export default function AddItemPage() {
     setSubmitting(true);
 
     try {
-      // In a real app, you'd get the token:
-      // const token = await auth.currentUser?.getIdToken();
-      // headers: { 'Authorization': `Bearer ${token}` }
+      const token = await auth.currentUser?.getIdToken();
       
       const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api'}/items`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': `Bearer fake-token-for-now`
+          'Authorization': `Bearer ${token}`
         },
         body: JSON.stringify({
           ...formData,

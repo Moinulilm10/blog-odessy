@@ -48,10 +48,11 @@ export default function ManageItemsPage() {
 
     setDeleting(id);
     try {
+      const token = await auth.currentUser?.getIdToken();
       const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api'}/items/${id}`, {
         method: 'DELETE',
         headers: {
-          'Authorization': `Bearer fake-token-for-now`
+          'Authorization': `Bearer ${token}`
         }
       });
 
